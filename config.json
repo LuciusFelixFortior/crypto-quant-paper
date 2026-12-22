@@ -1,0 +1,127 @@
+{
+  "name": "Crypto Quant 数字货币十策略模拟盘",
+  "symbols": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD",
+    "XRP-USD",
+    "DOGE-USD",
+    "ADA-USD",
+    "LINK-USD",
+    "AVAX-USD",
+    "LTC-USD",
+    "DOT-USD"
+  ],
+  "fee_bps": 15,
+  "allow_short": false,
+  "strategies": [
+    {
+      "id": "01-dual-ma",
+      "name": "1 双均线趋势 Dual MA",
+      "type": "dual_ma",
+      "params": {
+        "fast": 20,
+        "slow": 60,
+        "top_n": 6,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "02-donchian",
+      "name": "2 唐奇安通道 Donchian",
+      "type": "breakout",
+      "params": {
+        "window": 40,
+        "top_n": 5,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "03-momentum",
+      "name": "3 动量轮动 Momentum",
+      "type": "momentum",
+      "params": {
+        "window": 50,
+        "mom": 30,
+        "top_n": 4,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "04-ema",
+      "name": "4 EMA金叉 EMA Cross",
+      "type": "ema_cross",
+      "params": {
+        "fast": 12,
+        "slow": 26,
+        "top_n": 6,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "05-macd",
+      "name": "5 MACD趋势",
+      "type": "macd",
+      "params": {
+        "top_n": 6,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "06-bollinger-break",
+      "name": "6 布林带突破 Bollinger Breakout",
+      "type": "bollinger_breakout",
+      "params": {
+        "window": 20,
+        "top_n": 5,
+        "gross": 0.9
+      }
+    },
+    {
+      "id": "07-rsi-reversion",
+      "name": "7 RSI均值回归",
+      "type": "rsi_reversion",
+      "params": {
+        "window": 14,
+        "top_n": 4,
+        "gross": 0.85,
+        "proportional": true,
+        "min_score": 0.1
+      }
+    },
+    {
+      "id": "08-grid",
+      "name": "8 网格低吸 Grid-Lite",
+      "type": "grid",
+      "params": {
+        "window": 20,
+        "top_n": 6,
+        "gross": 0.9,
+        "proportional": true,
+        "min_score": 0.05
+      }
+    },
+    {
+      "id": "09-dca",
+      "name": "9 定投趋势 DCA",
+      "type": "dca",
+      "params": {
+        "window": 50,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "10-vol-target",
+      "name": "10 波动率目标 Vol Target",
+      "type": "vol_target",
+      "params": {
+        "window": 50,
+        "gross": 0.95,
+        "target_vol": 0.4
+      }
+    }
+  ],
+  "gate_symbol": "BTC-USD",
+  "anchor_symbol": "BTC-USD",
+  "anchor_min": 0.2
+}
