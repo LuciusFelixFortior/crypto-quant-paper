@@ -1,30 +1,30 @@
 {
   "inception": "2026-12-21T18:36:37.769651+00:00",
-  "runs": 45,
+  "runs": 46,
   "accounts": {
     "01-dual-ma": {
       "cash": 5000.0,
       "positions": {},
       "last_equity": 5000.0,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "02-donchian": {
       "cash": 5000.0,
       "positions": {},
       "last_equity": 5000.0,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "03-momentum": {
       "cash": 4912.859950705033,
       "positions": {},
       "last_equity": 4912.86,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "04-ema": {
       "cash": 4670.862369768584,
       "positions": {},
       "last_equity": 4670.86,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "05-macd": {
       "cash": 2587.9273989327553,
@@ -36,25 +36,25 @@
         "DOT-USD": 468.45467565908797,
         "XRP-USD": 341.65584928817776
       },
-      "last_equity": 4908.71,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_equity": 4911.61,
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "06-bollinger-break": {
       "cash": 4606.690736506075,
       "positions": {},
       "last_equity": 4606.69,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "07-rsi-reversion": {
-      "cash": 2767.5286736207736,
+      "cash": 2845.3917489307382,
       "positions": {
-        "AVAX-USD": 125.70672530080871,
+        "AVAX-USD": 96.85555732007958,
         "DOT-USD": 1526.933625544562,
-        "LINK-USD": 46.5917346734432,
-        "LTC-USD": 11.52472765390369
+        "LTC-USD": 11.52472765390369,
+        "DOGE-USD": 9258.854300999588
       },
-      "last_equity": 4974.88,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_equity": 4968.91,
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "08-grid": {
       "cash": 2551.336080543805,
@@ -67,8 +67,8 @@
         "ADA-USD": 3102.4586778609323,
         "LINK-USD": 52.53846513671474
       },
-      "last_equity": 4968.37,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_equity": 4969.6,
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "09-dca": {
       "cash": 2619.4345000000008,
@@ -84,28 +84,28 @@
         "LTC-USD": 3.6668663870581186,
         "DOT-USD": 277.87867780602977
       },
-      "last_equity": 4964.92,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_equity": 4971.04,
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "10-vol-target": {
       "cash": 4680.330111842846,
       "positions": {},
       "last_equity": 4680.33,
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00"
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00"
     },
     "11-short-momentum": {
-      "cash": 5138.855460667193,
+      "cash": 5138.847543121915,
       "positions": {
         "BTC-USD": 0.021600702800466314,
         "AVAX-USD": -66.79729248307802,
         "LTC-USD": -9.523836368103584,
         "DOT-USD": -693.1608133086876
       },
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00",
-      "last_equity": 5076.1
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00",
+      "last_equity": 5085.18
     },
     "12-short-trend": {
-      "cash": 7246.036390504375,
+      "cash": 7246.0204207192855,
       "positions": {
         "BTC-USD": -0.004860158130104921,
         "ETH-USD": -0.15093681449530083,
@@ -118,8 +118,8 @@
         "LTC-USD": -5.424039342365363,
         "DOT-USD": -415.89648798521256
       },
-      "last_borrow_ts": "2027-01-02T00:41:41+00:00",
-      "last_equity": 5094.36
+      "last_borrow_ts": "2027-01-02T07:11:46+00:00",
+      "last_equity": 5094.32
     },
     "13-opt-long-call": {
       "cash": 2000.0,
@@ -142,7 +142,7 @@
           "multiplier": 0.21467155573979146
         }
       ],
-      "last_equity": 1868.89
+      "last_equity": 1849.78
     },
     "15-opt-short-put-spread": {
       "cash": 2000.0,
@@ -175,7 +175,7 @@
           "multiplier": 0.21600702800466315
         }
       ],
-      "last_equity": 2011.91
+      "last_equity": 2009.33
     },
     "17-opt-iron-condor": {
       "cash": 2143.5513159543407,
@@ -222,7 +222,7 @@
           "multiplier": 0.21600702800466315
         }
       ],
-      "last_equity": 2041.87
+      "last_equity": 2045.32
     },
     "18-opt-long-straddle": {
       "cash": 1798.8679084519454,
@@ -249,8 +249,8 @@
           "multiplier": 0.21600702800466315
         }
       ],
-      "last_equity": 1898.38
+      "last_equity": 1894.84
     }
   },
-  "last_run": "2027-01-02T00:41:41+00:00"
+  "last_run": "2027-01-02T07:11:46+00:00"
 }
